@@ -4,88 +4,148 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Explore Sylhet Smart</title>
-<link rel="stylesheet" href="style.css">
+<style>
+  body {
+    margin: 0;
+    font-family: Arial;
+    background-color: white;
+    color: olive;
+    text-align: center;
+  }
+  header {
+    background-color: olive;
+    padding: 15px;
+  }
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 40px;
+  }
+  nav {
+    display: inline-block;
+  }
+  nav a {
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+  }
+  nav a:hover {
+    color: white;
+  }
+  section {
+    padding: 30px 20px;
+  }
+  h1 {
+    font-size: 36px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  p {
+    font-size: 16px;
+    color:black
+  }
+  input {
+    padding: 8px;
+    margin: 5px;
+  }
+  button {
+    padding: 8px 15px;
+    margin: 5px;
+    background-color: darkkhaki;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .card {
+    width: 320px;
+    display: inline-block;
+    margin: 10px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    vertical-align: top;
+  }
+  footer {
+    background-color: darkkhaki;
+    padding: 15px;
+  }
+</style>
 </head>
 <body>
 
-<nav>
- <b> <div class="logo">Explore Sylhet</div>
-  <div>
-    <a href="#home">Home</a>
+<header>
+  <div class="logo">Explore Sylhet</div>
+  <nav>
+    <a href="index.html">Home</a>
     <a href="places.html">Places</a>
     <a href="hotels.html">Hotels</a>
-    <a href="restaurants.html">Restaurants</a>
-    <a href="#budget">Budget</a>
-    <a href="#auth">Login</a>
-    <a href="#contact">Contact</a>
-    </div>
-  </div>
- </b>
-</nav>
+    <a href="restrurents.html">Restaurants</a>
+    <a href="budget.html">Budget</a>
+    <a href="login.html">Login</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 </header>
-<section id="home">
-  <header style="background-color: darkkhaki;">
+
+<section>
   <h1>Welcome to Sylhet - The Tea Capital</h1>
-  <p>Sylhet is the most beautiful tourist destination in Bangladesh.Sylhet is known as the Tea Capital and the Land of Natural Beauty in Bangladesh.</p>
-  <p> It's right next to the Meghalaya hills of India, so you get hills, crystal clear rivers, white stones, swamp forests and tea gardens all in one district.</p>
+  <b>
+  <p>Sylhet is the most beautiful tourist destination in Bangladesh. Sylhet is known as the Tea Capital and the Land of Natural Beauty in Bangladesh.</p>
+  <p>It's right next to the Meghalaya hills of India, so you get hills, crystal clear rivers, white stones, swamp forests and tea gardens all in one district.</p>
   <p>Here are the top 6 places : Jaflong, Ratargul, Bichanakandi, Lalakhal, Sada Pathor, Madhabkunda in one website</p>
+</b>
 </section>
 
-<section id="auth">
-  <header style="background-color:olive ;">
-  <h2> Login & Registration</h2>
-  <div class="auth-box">
-    <input type="text" id="username"placeholder="Enter Username">
-    <input type="password" id="password" placeholder="Enter Password">
-    <input type="submit">
-    <br>
-    <button onclick="register()">Register</button>
-    <button onclick="login()" class="blue">Login</button>
-    <button onclick="logout()" class="blue">Logout</button>
-    
-  </div>
-  </header>
+<section>
+  <h2>Login &amp; Registration</h2>
+  <input type="text" placeholder="Enter Username">
+  <input type="password" placeholder="Enter Password">
+  <br>
+  <button>Register</button>
+  <button>Login</button>
+  <button>Logout</button>
 </section>
 
-<header style="background-color: olive;">
-<section id="places">
+<section>
   <h2>Top 6 Tourist Places - Full Details</h2>
-  <div id="all-places" class="grid"></div>
+  <div class="card"><h3>Jaflong</h3></div>
+  <div class="card"><h3>Ratargul</h3></div>
+  <div class="card"><h3>Bichanakandi</h3></div>
+  <div class="card"><h3>Lalakhal</h3></div>
+  <div class="card"><h3>Sada Pathor</h3></div>
+  <div class="card"><h3>Madhabkunda</h3></div>
 </section>
-
-<section id="hotels">
+<section>
   <h2>Hotels in Sylhet</h2>
-  <div id="hotel-list" class="grid"></div>
+</section>
+<section>
+  <h2>Restrurents in Sylhet</h2>
 </section>
 
-
-<section id="restaurants">
-  <h2>Restaurants in Sylhet</h2>
-  <div id="restaurant-list" class="grid"></div>
-</section>
-
-
-<section id="budget">
+<section>
   <h2>Tour Budget Calculator</h2>
-  <div class="auth-box">
-    Persons: <input type="number" id="person" value=" ">
-    Days: <input type="number" id="days" value=" ">
-    <button onclick="calculate()">Calculate Total Cost</button>
-    <h3 id="result">Total: 0 Taka</h3>
-   <b> <p>1500 Taka per person per day (Hotel+Food+Transport)</p>
-  </b>
-  </div>
+  Persons: <input type="number" value=" ">
+  Days: <input type="number" value=" ">
+  <button>Calculate Total Cost</button>
+  <p>Total: 0 Taka</p>
 </section>
-</header>
-<footer style="background-color: darkkhaki;">
-<section id="contact">
-  <h2>Contact us</h2>
-  <p><b>A web based personalized travel planner for Sylhet</b></p>
-  <b><p>Phone: 01747947081 | 01932491894</p>
-  <p><a href ="#Email">Email:islamshoshi253@gmail.com</a></p>
-  </b>
+
+<section>
+  <h2>Contact Us</h2>
+  <b>
+  <p>For any information, contact with us.</p>
+  <p>Email:islamshoshi253@gmail.com</p>
+   <p>Location: Sylhet, Bangladesh</p>
+   </b>
 </section>
+
+<footer>
+  <b>
+  <p>Explore Sylhet Smart. All rights reserved.</p>
+  </b>
 </footer>
+
 </body>
 </html>
-
