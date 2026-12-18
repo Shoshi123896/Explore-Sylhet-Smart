@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Budget - Explore Sylhet</title>
+<style>
+  body { font-family: Arial; background: #f0f7f0; margin: 0; }
+  nav { background: olive; color: white; padding: 15px 30px; display: flex; justify-content: space-between; }
+  nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+  .container { max-width: 1000px; margin: auto; padding: 20px; }
+  h1 { text-align: center; color: olive; }
+  .place-box { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+  input { width: 100%; padding: 10px; margin: 5px 0 15px 0; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+  button { width: 100%; background: olive; color: white; border: none; padding: 10px; border-radius: 5px; font-weight: bold; }
+  h2 { color: olive; text-align: center; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div><b>Explore Sylhet</b></div>
+  <div><a href="index.html">Home</a> <a href="places.html">Places</a> <a href="hotels.html">Hotels</a> <a href="restaurant.html">Restaurants</a> <a href="budget.html">Budget</a></div>
+</nav>
+
+<div class="container">
+<h1>Tour Budget Calculator</h1>
+
+<div class="place-box">
+  <b>Persons:</b>
+  <input type="number" id="persons" placeholder="Example: 2">
+
+  <b>Days:</b>
+  <input type="number" id="days" placeholder="Example: 2">
+
+  <b>Cost Per Person Per Day:</b>
+  <input type="number" id="cost" placeholder="Example: 2000">
+
+  <button onclick="calculate()">Calculate</button>
+
+  <h2 id="result">Total: 0 Taka</h2>
+</div>
+</div>
+
+<script>
+function calculate() {
+  let persons = document.getElementById("persons").value;
+  let days = document.getElementById("days").value;
+  let cost = document.getElementById("cost").value;
+
+  let total = persons * days * cost;
+
+  document.getElementById("result").innerHTML = "Total: " + total + " Taka";
+}
+</script>
+
+</body>
+</html>
